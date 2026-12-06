@@ -188,7 +188,8 @@ button {
 </html>
 ```
 ## OUTPUT:
-![alt text](<../env1/Screenshot 2026-12-06 135000.png>)
+<img width="1100" height="320" alt="Screenshot 2026-12-06 135000" src="https://github.com/user-attachments/assets/aeddaf1a-3336-4430-8ac5-dcf97ca303ea" />
+
 
 
 ## RESULT:
