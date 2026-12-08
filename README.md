@@ -191,8 +191,6 @@ button {
 <<<<<<< HEAD
 ![alt text](<Screenshot 2026-12-08 214740.png>) OUTPUT:
 =======
-<img width="1100" height="320" alt="Screenshot 2026-12-06 135000" src="https://github.com/user-attachments/assets/aeddaf1a-3336-4430-8ac5-dcf97ca303ea" />
->>>>>>> 3f60b4fc4473e5c62f402db2b8cbba26a86a8646
 
 
 
