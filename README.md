@@ -189,7 +189,7 @@ button {
 ```
 ## OUTPUT:
 <<<<<<< HEAD
-![alt text](<Screenshot 2026-12-08 214740.png>) OUTPUT:
+![alt text](<Screenshot 2026-12-08 214740.png>) 
 =======
 
 
