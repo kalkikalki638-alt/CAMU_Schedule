@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:06.12.26
+## Date:08.12.26
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -188,7 +188,8 @@ button {
 </html>
 ```
 ## OUTPUT:
-![alt text](<../env1/Screenshot 2026-12-06 135000.png>)
+![alt text](<Screenshot 2026-12-08 214740.png>) OUTPUT:
+
 
 
 ## RESULT:
